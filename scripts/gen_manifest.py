@@ -17,7 +17,7 @@ RAW_BASE = "https://raw.githubusercontent.com/zyk06020cc/emby-icons/main/icons/"
 JSD_BASE = "https://cdn.jsdelivr.net/gh/zyk06020cc/emby-icons@main/icons/"
 
 TITLE = "自建 Emby 图标库"
-DESC = "自用图标库：Emby/Jellyfin/Plex 播放器、网盘、NAS 与影视分类，透明 PNG 512×512"
+DESC = "自用图标库：cy01 和 cy02，透明 PNG 512×512"
 
 
 def entries(base):
