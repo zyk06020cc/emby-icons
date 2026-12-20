@@ -189,7 +189,7 @@ def _text(label, color="#ffffff"):
         size = 96
     else:
         size = 84
-    limit = int(SIZE * 0.76)
+    limit = int(SIZE * 0.68)
     while True:
         font = ImageFont.truetype(FONT_PATH, size)
         tmp = ImageDraw.Draw(img)

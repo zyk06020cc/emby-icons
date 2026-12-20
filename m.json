@@ -1,0 +1,378 @@
+{
+ "name": "自建 Emby 图标库",
+ "description": "自用图标库：Emby/Jellyfin/Plex 播放器、网盘、NAS 与影视分类，透明 PNG 512×512",
+ "icons": [
+  {
+   "name": "115",
+   "url": "https://raw.githubusercontent.com/zyk06020cc/emby-icons/main/icons/115.png"
+  },
+  {
+   "name": "123云盘",
+   "url": "https://raw.githubusercontent.com/zyk06020cc/emby-icons/main/icons/123Pan.png"
+  },
+  {
+   "name": "4K",
+   "url": "https://raw.githubusercontent.com/zyk06020cc/emby-icons/main/icons/4K.png"
+  },
+  {
+   "name": "8K",
+   "url": "https://raw.githubusercontent.com/zyk06020cc/emby-icons/main/icons/8K.png"
+  },
+  {
+   "name": "AList",
+   "url": "https://raw.githubusercontent.com/zyk06020cc/emby-icons/main/icons/Alist.png"
+  },
+  {
+   "name": "阿里云盘",
+   "url": "https://raw.githubusercontent.com/zyk06020cc/emby-icons/main/icons/AliyunDrive.png"
+  },
+  {
+   "name": "Android",
+   "url": "https://raw.githubusercontent.com/zyk06020cc/emby-icons/main/icons/Android.png"
+  },
+  {
+   "name": "动漫",
+   "url": "https://raw.githubusercontent.com/zyk06020cc/emby-icons/main/icons/Anime.png"
+  },
+  {
+   "name": "Apple",
+   "url": "https://raw.githubusercontent.com/zyk06020cc/emby-icons/main/icons/Apple.png"
+  },
+  {
+   "name": "Apple TV",
+   "url": "https://raw.githubusercontent.com/zyk06020cc/emby-icons/main/icons/AppleTV.png"
+  },
+  {
+   "name": "有声书",
+   "url": "https://raw.githubusercontent.com/zyk06020cc/emby-icons/main/icons/Audiobook.png"
+  },
+  {
+   "name": "百度网盘",
+   "url": "https://raw.githubusercontent.com/zyk06020cc/emby-icons/main/icons/Baidu.png"
+  },
+  {
+   "name": "哔哩哔哩",
+   "url": "https://raw.githubusercontent.com/zyk06020cc/emby-icons/main/icons/Bilibili.png"
+  },
+  {
+   "name": "蓝光",
+   "url": "https://raw.githubusercontent.com/zyk06020cc/emby-icons/main/icons/BluRay.png"
+  },
+  {
+   "name": "粤语",
+   "url": "https://raw.githubusercontent.com/zyk06020cc/emby-icons/main/icons/Cantonese.png"
+  },
+  {
+   "name": "华语",
+   "url": "https://raw.githubusercontent.com/zyk06020cc/emby-icons/main/icons/Chinese.png"
+  },
+  {
+   "name": "Cloudflare",
+   "url": "https://raw.githubusercontent.com/zyk06020cc/emby-icons/main/icons/Cloudflare.png"
+  },
+  {
+   "name": "合集",
+   "url": "https://raw.githubusercontent.com/zyk06020cc/emby-icons/main/icons/Collection.png"
+  },
+  {
+   "name": "演唱会",
+   "url": "https://raw.githubusercontent.com/zyk06020cc/emby-icons/main/icons/Concert.png"
+  },
+  {
+   "name": "课程",
+   "url": "https://raw.githubusercontent.com/zyk06020cc/emby-icons/main/icons/Course.png"
+  },
+  {
+   "name": "Discord",
+   "url": "https://raw.githubusercontent.com/zyk06020cc/emby-icons/main/icons/Discord.png"
+  },
+  {
+   "name": "Docker",
+   "url": "https://raw.githubusercontent.com/zyk06020cc/emby-icons/main/icons/Docker.png"
+  },
+  {
+   "name": "纪录片",
+   "url": "https://raw.githubusercontent.com/zyk06020cc/emby-icons/main/icons/Documentary.png"
+  },
+  {
+   "name": "Dropbox",
+   "url": "https://raw.githubusercontent.com/zyk06020cc/emby-icons/main/icons/Dropbox.png"
+  },
+  {
+   "name": "Emby",
+   "url": "https://raw.githubusercontent.com/zyk06020cc/emby-icons/main/icons/Emby.png"
+  },
+  {
+   "name": "飞牛",
+   "url": "https://raw.githubusercontent.com/zyk06020cc/emby-icons/main/icons/Feiniu.png"
+  },
+  {
+   "name": "Fileball",
+   "url": "https://raw.githubusercontent.com/zyk06020cc/emby-icons/main/icons/Fileball.png"
+  },
+  {
+   "name": "游戏",
+   "url": "https://raw.githubusercontent.com/zyk06020cc/emby-icons/main/icons/Games.png"
+  },
+  {
+   "name": "Google",
+   "url": "https://raw.githubusercontent.com/zyk06020cc/emby-icons/main/icons/Google.png"
+  },
+  {
+   "name": "Hills",
+   "url": "https://raw.githubusercontent.com/zyk06020cc/emby-icons/main/icons/Hills.png"
+  },
+  {
+   "name": "Home Assistant",
+   "url": "https://raw.githubusercontent.com/zyk06020cc/emby-icons/main/icons/HomeAssistant.png"
+  },
+  {
+   "name": "家庭影院",
+   "url": "https://raw.githubusercontent.com/zyk06020cc/emby-icons/main/icons/HomeTheater.png"
+  },
+  {
+   "name": "iCloud",
+   "url": "https://raw.githubusercontent.com/zyk06020cc/emby-icons/main/icons/iCloud.png"
+  },
+  {
+   "name": "Infuse",
+   "url": "https://raw.githubusercontent.com/zyk06020cc/emby-icons/main/icons/Infuse.png"
+  },
+  {
+   "name": "日剧",
+   "url": "https://raw.githubusercontent.com/zyk06020cc/emby-icons/main/icons/JDrama.png"
+  },
+  {
+   "name": "Jellyfin",
+   "url": "https://raw.githubusercontent.com/zyk06020cc/emby-icons/main/icons/Jellyfin.png"
+  },
+  {
+   "name": "极空间",
+   "url": "https://raw.githubusercontent.com/zyk06020cc/emby-icons/main/icons/Jizhipan.png"
+  },
+  {
+   "name": "韩剧",
+   "url": "https://raw.githubusercontent.com/zyk06020cc/emby-icons/main/icons/KDrama.png"
+  },
+  {
+   "name": "少儿",
+   "url": "https://raw.githubusercontent.com/zyk06020cc/emby-icons/main/icons/Kids.png"
+  },
+  {
+   "name": "Kodi",
+   "url": "https://raw.githubusercontent.com/zyk06020cc/emby-icons/main/icons/Kodi.png"
+  },
+  {
+   "name": "Linux",
+   "url": "https://raw.githubusercontent.com/zyk06020cc/emby-icons/main/icons/Linux.png"
+  },
+  {
+   "name": "直播",
+   "url": "https://raw.githubusercontent.com/zyk06020cc/emby-icons/main/icons/Live.png"
+  },
+  {
+   "name": "国语",
+   "url": "https://raw.githubusercontent.com/zyk06020cc/emby-icons/main/icons/Mandarin.png"
+  },
+  {
+   "name": "媒体库",
+   "url": "https://raw.githubusercontent.com/zyk06020cc/emby-icons/main/icons/MediaLibrary.png"
+  },
+  {
+   "name": "移动云盘",
+   "url": "https://raw.githubusercontent.com/zyk06020cc/emby-icons/main/icons/MobileCloud.png"
+  },
+  {
+   "name": "电影",
+   "url": "https://raw.githubusercontent.com/zyk06020cc/emby-icons/main/icons/Movies.png"
+  },
+  {
+   "name": "音乐",
+   "url": "https://raw.githubusercontent.com/zyk06020cc/emby-icons/main/icons/Music.png"
+  },
+  {
+   "name": "MusicBrainz",
+   "url": "https://raw.githubusercontent.com/zyk06020cc/emby-icons/main/icons/MusicBrainz.png"
+  },
+  {
+   "name": "MV",
+   "url": "https://raw.githubusercontent.com/zyk06020cc/emby-icons/main/icons/MV.png"
+  },
+  {
+   "name": "NAS",
+   "url": "https://raw.githubusercontent.com/zyk06020cc/emby-icons/main/icons/NAS.png"
+  },
+  {
+   "name": "Netflix",
+   "url": "https://raw.githubusercontent.com/zyk06020cc/emby-icons/main/icons/Netflix.png"
+  },
+  {
+   "name": "Nextcloud",
+   "url": "https://raw.githubusercontent.com/zyk06020cc/emby-icons/main/icons/Nextcloud.png"
+  },
+  {
+   "name": "nPlayer",
+   "url": "https://raw.githubusercontent.com/zyk06020cc/emby-icons/main/icons/nPlayer.png"
+  },
+  {
+   "name": "NVIDIA",
+   "url": "https://raw.githubusercontent.com/zyk06020cc/emby-icons/main/icons/Nvidia.png"
+  },
+  {
+   "name": "OneDrive",
+   "url": "https://raw.githubusercontent.com/zyk06020cc/emby-icons/main/icons/OneDrive.png"
+  },
+  {
+   "name": "OpenMediaVault",
+   "url": "https://raw.githubusercontent.com/zyk06020cc/emby-icons/main/icons/OpenMediaVault.png"
+  },
+  {
+   "name": "摄影",
+   "url": "https://raw.githubusercontent.com/zyk06020cc/emby-icons/main/icons/Photography.png"
+  },
+  {
+   "name": "PikPak",
+   "url": "https://raw.githubusercontent.com/zyk06020cc/emby-icons/main/icons/PikPak.png"
+  },
+  {
+   "name": "Plex",
+   "url": "https://raw.githubusercontent.com/zyk06020cc/emby-icons/main/icons/Plex.png"
+  },
+  {
+   "name": "Portainer",
+   "url": "https://raw.githubusercontent.com/zyk06020cc/emby-icons/main/icons/Portainer.png"
+  },
+  {
+   "name": "qBittorrent",
+   "url": "https://raw.githubusercontent.com/zyk06020cc/emby-icons/main/icons/qBittorrent.png"
+  },
+  {
+   "name": "夸克",
+   "url": "https://raw.githubusercontent.com/zyk06020cc/emby-icons/main/icons/Quark.png"
+  },
+  {
+   "name": "Radarr",
+   "url": "https://raw.githubusercontent.com/zyk06020cc/emby-icons/main/icons/Radarr.png"
+  },
+  {
+   "name": "原盘",
+   "url": "https://raw.githubusercontent.com/zyk06020cc/emby-icons/main/icons/Remux.png"
+  },
+  {
+   "name": "SenPlayer",
+   "url": "https://raw.githubusercontent.com/zyk06020cc/emby-icons/main/icons/SenPlayer.png"
+  },
+  {
+   "name": "服务器",
+   "url": "https://raw.githubusercontent.com/zyk06020cc/emby-icons/main/icons/Server.png"
+  },
+  {
+   "name": "Sonarr",
+   "url": "https://raw.githubusercontent.com/zyk06020cc/emby-icons/main/icons/Sonarr.png"
+  },
+  {
+   "name": "Sony",
+   "url": "https://raw.githubusercontent.com/zyk06020cc/emby-icons/main/icons/Sony.png"
+  },
+  {
+   "name": "体育",
+   "url": "https://raw.githubusercontent.com/zyk06020cc/emby-icons/main/icons/Sports.png"
+  },
+  {
+   "name": "Spotify",
+   "url": "https://raw.githubusercontent.com/zyk06020cc/emby-icons/main/icons/Spotify.png"
+  },
+  {
+   "name": "Stremio",
+   "url": "https://raw.githubusercontent.com/zyk06020cc/emby-icons/main/icons/Stremio.png"
+  },
+  {
+   "name": "群晖",
+   "url": "https://raw.githubusercontent.com/zyk06020cc/emby-icons/main/icons/Synology.png"
+  },
+  {
+   "name": "Telegram",
+   "url": "https://raw.githubusercontent.com/zyk06020cc/emby-icons/main/icons/Telegram.png"
+  },
+  {
+   "name": "天翼云盘",
+   "url": "https://raw.githubusercontent.com/zyk06020cc/emby-icons/main/icons/TianyiCloud.png"
+  },
+  {
+   "name": "Tidal",
+   "url": "https://raw.githubusercontent.com/zyk06020cc/emby-icons/main/icons/Tidal.png"
+  },
+  {
+   "name": "Transmission",
+   "url": "https://raw.githubusercontent.com/zyk06020cc/emby-icons/main/icons/Transmission.png"
+  },
+  {
+   "name": "TrueNAS",
+   "url": "https://raw.githubusercontent.com/zyk06020cc/emby-icons/main/icons/TrueNAS.png"
+  },
+  {
+   "name": "电视剧",
+   "url": "https://raw.githubusercontent.com/zyk06020cc/emby-icons/main/icons/TV.png"
+  },
+  {
+   "name": "UC网盘",
+   "url": "https://raw.githubusercontent.com/zyk06020cc/emby-icons/main/icons/UC.png"
+  },
+  {
+   "name": "美剧",
+   "url": "https://raw.githubusercontent.com/zyk06020cc/emby-icons/main/icons/UDrama.png"
+  },
+  {
+   "name": "Unraid",
+   "url": "https://raw.githubusercontent.com/zyk06020cc/emby-icons/main/icons/Unraid.png"
+  },
+  {
+   "name": "综艺",
+   "url": "https://raw.githubusercontent.com/zyk06020cc/emby-icons/main/icons/Variety.png"
+  },
+  {
+   "name": "VidHub",
+   "url": "https://raw.githubusercontent.com/zyk06020cc/emby-icons/main/icons/VidHub.png"
+  },
+  {
+   "name": "VLC",
+   "url": "https://raw.githubusercontent.com/zyk06020cc/emby-icons/main/icons/VLC.png"
+  },
+  {
+   "name": "已看完",
+   "url": "https://raw.githubusercontent.com/zyk06020cc/emby-icons/main/icons/Watched.png"
+  },
+  {
+   "name": "正在看",
+   "url": "https://raw.githubusercontent.com/zyk06020cc/emby-icons/main/icons/Watching.png"
+  },
+  {
+   "name": "待看",
+   "url": "https://raw.githubusercontent.com/zyk06020cc/emby-icons/main/icons/Watchlist.png"
+  },
+  {
+   "name": "小幻影视",
+   "url": "https://raw.githubusercontent.com/zyk06020cc/emby-icons/main/icons/Xiaohuan.png"
+  },
+  {
+   "name": "小米",
+   "url": "https://raw.githubusercontent.com/zyk06020cc/emby-icons/main/icons/Xiaomi.png"
+  },
+  {
+   "name": "小雅",
+   "url": "https://raw.githubusercontent.com/zyk06020cc/emby-icons/main/icons/Xiaoya.png"
+  },
+  {
+   "name": "迅雷",
+   "url": "https://raw.githubusercontent.com/zyk06020cc/emby-icons/main/icons/Xunlei.png"
+  },
+  {
+   "name": "Yamby",
+   "url": "https://raw.githubusercontent.com/zyk06020cc/emby-icons/main/icons/Yamby.png"
+  },
+  {
+   "name": "YouTube",
+   "url": "https://raw.githubusercontent.com/zyk06020cc/emby-icons/main/icons/YouTube.png"
+  }
+ ]
+}
