@@ -1,2 +1,1 @@
-# emby-icons
-Emby icon library
+# Emby Icon Library
