@@ -3,6 +3,14 @@
  "description": "自用图标库：cy01 和 cy02，透明 PNG 512×512",
  "icons": [
   {
+   "name": "cc01",
+   "url": "https://raw.githubusercontent.com/zyk06020cc/emby-icons/main/icons/cc01.png"
+  },
+  {
+   "name": "cc02",
+   "url": "https://raw.githubusercontent.com/zyk06020cc/emby-icons/main/icons/cc02.png"
+  },
+  {
    "name": "cy01",
    "url": "https://raw.githubusercontent.com/zyk06020cc/emby-icons/main/icons/cy01.png"
   },
