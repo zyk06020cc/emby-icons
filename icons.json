@@ -79,8 +79,12 @@
    "url": "https://raw.githubusercontent.com/zyk06020cc/emby-icons/main/icons/ok01.gif"
   },
   {
+   "name": "ok02",
+   "url": "https://raw.githubusercontent.com/zyk06020cc/emby-icons/main/icons/ok02.gif"
+  },
+  {
    "name": "ok03",
-   "url": "https://raw.githubusercontent.com/zyk06020cc/emby-icons/main/icons/ok03.gif"
+   "url": "https://raw.githubusercontent.com/zyk06020cc/emby-icons/main/icons/ok03.png"
   },
   {
    "name": "ok04",
@@ -89,10 +93,6 @@
   {
    "name": "ok05",
    "url": "https://raw.githubusercontent.com/zyk06020cc/emby-icons/main/icons/ok05.png"
-  },
-  {
-   "name": "ok06",
-   "url": "https://raw.githubusercontent.com/zyk06020cc/emby-icons/main/icons/ok06.png"
   },
   {
    "name": "xingmu01",
