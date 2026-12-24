@@ -1,6 +1,6 @@
 {
  "name": "自建 Emby 图标库",
- "description": "自用图标库：cy01 和 cy02，透明 PNG 512×512",
+ "description": "自用图标库：透明圆角图标，PNG 512×512 / 动态 GIF 320×320",
  "icons": [
   {
    "name": "cc01",
@@ -17,6 +17,14 @@
   {
    "name": "cy02",
    "url": "https://cdn.jsdelivr.net/gh/zyk06020cc/emby-icons@main/icons/cy02.png"
+  },
+  {
+   "name": "略略略01",
+   "url": "https://cdn.jsdelivr.net/gh/zyk06020cc/emby-icons@main/icons/lll01.gif"
+  },
+  {
+   "name": "略略略02",
+   "url": "https://cdn.jsdelivr.net/gh/zyk06020cc/emby-icons@main/icons/lll02.gif"
   },
   {
    "name": "xingmu01",
