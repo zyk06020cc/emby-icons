@@ -3,6 +3,10 @@
  "description": "自用图标库：透明圆角图标，PNG 512×512 / 动态 GIF 320×320",
  "icons": [
   {
+   "name": "BDL01",
+   "url": "https://cdn.jsdelivr.net/gh/zyk06020cc/emby-icons@main/icons/bdl01.gif"
+  },
+  {
    "name": "cc01",
    "url": "https://cdn.jsdelivr.net/gh/zyk06020cc/emby-icons@main/icons/cc01.gif"
   },
@@ -153,6 +157,10 @@
   {
    "name": "予初02",
    "url": "https://cdn.jsdelivr.net/gh/zyk06020cc/emby-icons@main/icons/yc02.gif"
+  },
+  {
+   "name": "zsw01",
+   "url": "https://cdn.jsdelivr.net/gh/zyk06020cc/emby-icons@main/icons/zsw01.gif"
   },
   {
    "name": "zzm01",
